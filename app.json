@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Task 1 · List performance",
+    "slug": "rn-task-1-list-performance",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0b1020",
+    "ios": { "supportsTablet": true },
+    "android": { "predictiveBackGestureEnabled": false }
+  }
+}
